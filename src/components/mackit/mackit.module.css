@@ -95,9 +95,9 @@
     color: var(--mk-fg2);
     cursor: pointer;
     font-family: var(--mk-font);
-    font-size: 0.775rem;
+    font-size: 0.72rem;
     outline: none;
-    padding: 9px 30px 9px 12px;
+    padding: 7px 28px 7px 12px;
     transition: border-color 0.12s, color 0.12s;
 }
 
@@ -528,6 +528,6 @@
     .prereq,
     .presets { padding-left: 20px; padding-right: 20px; }
     .searchInp { width: 160px; }
-    .langSel { font-size: 0.7rem; padding: 8px 26px 8px 10px; }
+    .langSel { font-size: 0.7rem; padding: 6px 24px 6px 10px; }
     .kbdHint { display: none; }
 }
