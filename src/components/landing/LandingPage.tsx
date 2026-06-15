@@ -173,7 +173,7 @@ const LandingPage = () => {
             </section>
 
             <footer className={s.footer}>
-                <div>// mackit · homebrew installer for mac</div>
+                <div>// mackit · homebrew installer for mac · made by ch1nhcp</div>
                 <div className={s.footerLinks}>
                     <Link href='/app' className={s.footerLink}>
                         app
