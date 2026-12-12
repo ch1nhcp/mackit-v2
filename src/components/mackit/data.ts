@@ -513,6 +513,14 @@ export const APPS: App[] = [
 
     // Utilities
     {
+        id: 'klakk',
+        name: 'Klakk',
+        cat: 'utilities',
+        type: 'cask',
+        brew: 'levindong2026/klakk/klakk',
+        desc: 'Keyboard sounds · 3-day trial, then paid'
+    },
+    {
         id: 'unarchiver',
         name: 'The Unarchiver',
         cat: 'utilities',
